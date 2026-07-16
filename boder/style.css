@@ -1,0 +1,57 @@
+@charset "utf-8";
+
+p{
+    border: 1px solid #000;
+    width: 500px;
+    padding: 20px;
+    margin: 40px;
+}
+
+li {
+    /* 境界線 */
+    border: 1px solid #000;
+    /* スタイル調整 */
+    width: 100px;
+    margin-top: 10px;
+}
+
+/* 共通スタイル */
+div {
+    width: 200px;
+    height: 100px;
+    padding: 10px;
+    margin: 20px;
+}
+
+/* 実線 */
+.solid {
+    border: 1px solid #000;
+}
+/* 破線 */
+.dashed {
+  border: 3px dashed #67ddcf;
+}
+/* 点線 */
+.dotted {
+  border: 3px dotted #ffd3fe;
+}
+/* 二重線 */
+.double {
+  border: 5px double #a51dcb;
+}
+/* 彫り込んだような線 */
+.groove {
+  border: 4px groove #83b6fe;
+}
+/* 盛り上がったような線 */
+.ridge {
+  border: 10px ridge  #e58fff;
+}
+/* 内側に押し込んだような線 */
+.inset {
+  border: 10px inset  #b6ffcc;
+}
+/* 外側へ浮き出たような線 */
+.outset {
+  border: 30px outset #a51dcb;
+}

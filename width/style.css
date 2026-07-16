@@ -1,0 +1,21 @@
+@charset "utf-8";
+.box {
+    width: 100px;
+    background: skyblue;
+}
+
+.parent {
+    width: 600px;
+    background: aquamarine;
+}
+
+.child {
+    width: 50%;
+    height: 80px;
+    background: orange;
+}
+
+.gm {
+    width: 9em;
+    background: gold;
+}

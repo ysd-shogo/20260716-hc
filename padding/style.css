@@ -1,0 +1,33 @@
+@charset "utf-8";
+
+button {
+    padding: 10px 20px;
+}
+
+div {
+    width: 150px;
+    height: 100px;
+    background: rgb(255, 189, 240);
+    /* padding: 20px */
+    /* ＜値が4つの場合：上・右・下・左＞ */
+    padding: 10px 20px 30px 40px;
+}
+
+p {
+    background: #e46956;
+    width: 150px;
+    height: 100px;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+    padding-left: 40px;
+}
+
+.contact {
+    width: 200px;
+    text-align: center;
+    /* background: #377dc9; */
+    color: #fff;
+    padding: 10px 10px 10px 50px;
+    background: #377dc9 url("arrow.png") left 10px center / contain no-repeat;
+}

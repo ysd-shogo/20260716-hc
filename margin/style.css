@@ -1,0 +1,21 @@
+@charset "utf-8";
+
+.margin {
+    width: 200px;
+    margin: 40px 20px 60px 80px;
+    background: rgb(255, 151, 151);
+}
+
+li {
+    margin-top: 20px;
+}
+
+.centering {
+   /* 中央配置 */
+    width: 300px;
+    margin: 50px auto;
+    /* スタイル調整（確認用） */
+    height: 200px;
+    text-align: center;
+    background: #ccc;
+}
